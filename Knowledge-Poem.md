@@ -1,1 +1,0 @@
-![](Knowledge Hue Colour Animation)
